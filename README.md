@@ -1,33 +1,37 @@
-# <李瑞恩 /> | PERSONAL PROFILE
+# 🏆 李瑞恩｜PERSONAL PROFILE
 
 > **食一仁 · 06號**  
-> BUILDING MY OWN GAME. KEEP MOVING FORWARD.
+> **PLAY HARD. STAY ACTIVE. HAVE FUN.**
 
 ---
 
-## ▌01 — ABOUT ME
+## 🏀 PLAYER CARD｜基本資料
 
-| FIELD | DETAILS |
+| PROFILE | INFO |
 |:--|:--|
 | **NAME** | 李瑞恩 |
 | **CLASS / NO.** | 食一仁 06號 |
-| **STATUS** | ONLINE ● |
+| **TEAM SPIRIT** | NEVER GIVE UP |
 
-## ▌02 — INTERESTS
+## ⚡ MY SPORTS & HOBBIES
 
-```text
-[01] BASKETBALL   // 🏀
-[02] BADMINTON    // 🏸
-[03] BOARD GAMES  // 🎲
-```
+### 🏀 BASKETBALL
+團隊合作、傳球、投籃，在球場上享受每一次挑戰！
 
-## ▌03 — MY MINDSET
+### 🏸 BADMINTON
+專注每一球，享受速度與反應的樂趣！
 
-**FOCUS. PLAY. LEARN. REPEAT.**
-
-喜歡運動，也喜歡和朋友一起挑戰不同的桌遊。
-每一次練習、每一場遊戲，都是新的經驗值。
+### 🎲 BOARD GAMES
+動動腦筋，和朋友一起合作、競賽！
 
 ---
 
-<sub>© 2026 LI RUIEN · PERSONAL PAGE · SYSTEM ONLINE</sub>
+## 🔥 MY MOTTO
+
+**TRAIN · PLAY · IMPROVE**
+
+保持熱情，勇於挑戰，從每一次經驗中進步！
+
+---
+
+<sub>LI RUIEN · PERSONAL PROFILE · GAME ON!</sub>
