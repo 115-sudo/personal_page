@@ -9,9 +9,9 @@
 :root{color-scheme:dark;--bg:#050816;--panel:#0b1530;--cyan:#58edff;--blue:#668cff;--muted:#9aabc9}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 12% 12%,#123b70 0,transparent 35%),radial-gradient(ellipse at 88% 78%,#28145b 0,transparent 36%),radial-gradient(ellipse at 50% 50%,#0b1c39 0,transparent 65%),var(--bg);color:#edf5ff;font:16px/1.7 ui-sans-serif,system-ui,"Noto Sans TC",sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:linear-gradient(#58edff25 1px,transparent 1px),linear-gradient(90deg,#58edff25 1px,transparent 1px),linear-gradient(45deg,transparent 49.7%,#668cff16 50%,transparent 50.3%);background-size:42px 42px,42px 42px,120px 120px;mask-image:linear-gradient(to bottom,black,transparent 95%);z-index:0}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.3;background-image:radial-gradient(#8ceeff88 1px,transparent 1.5px),linear-gradient(#58edff20 1px,transparent 1px),linear-gradient(90deg,#58edff20 1px,transparent 1px),linear-gradient(45deg,transparent 49.7%,#668cff18 50%,transparent 50.3%);background-size:34px 34px,42px 42px,42px 42px,120px 120px;mask-image:linear-gradient(to bottom,black,transparent 95%);z-index:0}
 body:after{content:"";position:fixed;inset:-40%;pointer-events:none;background:conic-gradient(from 0deg,transparent 0 70%,#53e6ff0b 78%,transparent 86%);animation:orbit 32s linear infinite;z-index:0}
-@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes orbit{to{transform:rotate(360deg)}}\n.ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}\n.ambient span{position:absolute;display:block;border:1px solid #58edff30;border-radius:50%;box-shadow:0 0 35px #58edff12,inset 0 0 35px #668cff0b}\n.ambient span:nth-child(1){width:340px;height:340px;top:7%;right:-110px;transform:rotate(-25deg)}\n.ambient span:nth-child(2){width:210px;height:210px;bottom:8%;left:-75px;border-color:#9b83ff44}\n.ambient span:nth-child(3){width:90px;height:90px;top:48%;right:8%;border:2px dotted #58edff66;animation:orbit 24s linear infinite}\n.ambient span:nth-child(4){width:9px;height:9px;top:22%;left:12%;background:var(--cyan);border:0;box-shadow:0 0 18px 5px #58edff88}\n.ambient span:nth-child(5){width:6px;height:6px;bottom:25%;right:18%;background:#a99aff;border:0;box-shadow:0 0 16px 4px #9b83ff99}
 main{width:min(920px,calc(100% - 36px));margin:8vh auto;position:relative;z-index:1}
 .top{color:var(--cyan);font:12px/1.5 ui-monospace,monospace;letter-spacing:.22em}
 .hero{padding:42px 0 34px;border-bottom:1px solid #53e6ff66;position:relative}
@@ -31,10 +31,10 @@ section{margin-top:34px}.section-title{font:12px ui-monospace,monospace;color:va
 .motto{font-size:clamp(1.2rem,4vw,2rem);letter-spacing:.08em;color:#dceaff;text-shadow:0 0 22px #58edff45}
 footer{margin-top:50px;padding-top:18px;border-top:1px solid #526caa77;color:#7184a8;font:11px ui-monospace,monospace;letter-spacing:.1em}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:28px}main{margin:40px auto}}
-@media(prefers-reduced-motion:reduce){body:after{animation:none}.card{transition:none}}
+@media(prefers-reduced-motion:reduce){body:after,.ambient span:nth-child(3){animation:none}.card{transition:none}}
 </style>
 </head>
-<body><main>
+<body><div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><main>
 <div class="top">PERSONAL TERMINAL / PROFILE_006</div>
 <header class="hero">
 <div class="top">WELCOME TO MY SPACE</div>
