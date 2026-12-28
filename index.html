@@ -15,6 +15,7 @@ body:after{content:"";position:fixed;inset:-40%;pointer-events:none;background:c
 main{width:min(920px,calc(100% - 36px));margin:8vh auto;position:relative;z-index:1}
 .top{color:var(--cyan);font:12px/1.5 ui-monospace,monospace;letter-spacing:.22em}
 .hero{padding:42px 0 34px;border-bottom:1px solid #53e6ff66;position:relative}
+.profile-photo{display:block;width:148px;height:148px;object-fit:cover;border-radius:22px;border:2px solid var(--cyan);box-shadow:0 0 28px #58edff55,0 12px 32px #0008;margin:22px 0 18px}
 .hero:after{content:"";position:absolute;bottom:-1px;left:0;width:34%;height:2px;background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
 h1{font-size:clamp(2.7rem,8vw,5.5rem);line-height:1.08;letter-spacing:-.06em;margin:18px 0;background:linear-gradient(100deg,#fff 15%,var(--cyan),#8c9cff 75%);color:transparent;background-clip:text}
 .subtitle{color:var(--muted);letter-spacing:.12em}
@@ -37,6 +38,7 @@ footer{margin-top:50px;padding-top:18px;border-top:1px solid #526caa77;color:#71
 <div class="top">PERSONAL TERMINAL / PROFILE_006</div>
 <header class="hero">
 <div class="top">WELCOME TO MY SPACE</div>
+<img class="profile-photo" src="profile-photo.webp" alt="個人照片">
 <h1>李瑞恩<span style="color:#53e6ff">.</span></h1>
 <div class="subtitle">食一仁 · 06號 &nbsp; / &nbsp; KEEP MOVING FORWARD</div>
 <div class="status"><i class="dot"></i> SYSTEM ONLINE</div>
